@@ -1,0 +1,53 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "command-center",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["C:/Code/command-center/app.py"],
+      "port": 5500
+    },
+    {
+      "name": "options-pro-backend",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "uvicorn", "app:app", "--host", "0.0.0.0", "--port", "9080", "--reload", "--app-dir", "C:/Code1/options-pro-with-patterns-diagnostics/backend"],
+      "port": 9080
+    },
+    {
+      "name": "options-pro-frontend-legacy",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "9000", "--directory", "C:/Code1/options-pro-with-patterns-diagnostics/frontend"],
+      "port": 9000
+    },
+    {
+      "name": "options-pro-frontend-v2",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "C:/Code1/options-pro-with-patterns-diagnostics/frontend-v2"],
+      "port": 9001
+    },
+    {
+      "name": "antigravity",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["C:/Code/antigravity/spy_dashboard/app.py"],
+      "port": 5000
+    },
+    {
+      "name": "small-cap",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8888", "--app-dir", "C:/Code1/smallcap/backend"],
+      "port": 8888
+    },
+    {
+      "name": "market-analyzer",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8080", "--reload", "--app-dir", "C:/Code/options-tracker/backend"],
+      "port": 8080
+    },
+    {
+      "name": "gex-engine",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["C:/Code/gex_telegram/main.py"],
+      "port": 0
+    }
+  ]
+}

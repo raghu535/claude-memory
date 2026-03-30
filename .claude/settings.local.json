@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(PYTHONIOENCODING=utf-8 python3:*)",
+      "Bash(python -c:*)",
+      "Bash(python:*)",
+      "Bash(PYTHONIOENCODING=utf-8 python:*)",
+      "Bash(printf:*)",
+      "Bash(cmd //c \"python -c \"\"import os; os.system\\(''echo hello''\\)\"\"\")",
+      "Bash(x=\"hello world\")",
+      "Bash(powershell -Command:*)",
+      "Bash(/c/Code/claude-memory/raw_vs_actual.py:*)",
+      "Bash(/C/Code/claude-memory/trace_pipeline.py:*)",
+      "Bash(echo:*)",
+      "Bash(/dev/null:*)",
+      "Bash(\"C:/Code/claude-memory/trend_alignment.py\":*)",
+      "Bash(# Search all subdirs under C:\\\\Code and C:\\\\Code1 for any Dash/8050 app grep -rn \"\"8050\\\\|import dash\\\\|from dash\"\" /c/Code/ --include=\"\"*.py\"\" --exclude-dir=\"\".venv\"\" --exclude-dir=\"\"__pycache__\"\" --exclude-dir=\"\"node_modules\"\")",
+      "Bash(# Check if GEX Dashboard is referenced anywhere else grep -rn \"\"8050\"\" /c/Code/command-center/ --include=\"\"*.py\"\" --include=\"\"*.bat\"\" grep -rn \"\"gex.*dashboard\\\\|GEX.*Dashboard\"\" /c/Code/ --include=\"\"*.py\"\" --include=\"\"*.bat\"\" --include=\"\"*.md\"\" --exclude-dir=\"\".venv\"\" --exclude-dir=\"\"__pycache__\"\")",
+      "Bash(curl:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(grep:*)",
+      "Bash(tasklist:*)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(wmic process where \"name='python3.12.exe' or name='pythonw3.12.exe' or name='python.exe' or name='pythonw.exe'\" get ProcessId,CommandLine:*)",
+      "Bash(wmic process where \"name=''python3.12.exe'' or name=''python.exe''\" get ProcessId,CommandLine)",
+      "Bash(# Kill any leftover process wmic process where \"\"CommandLine like ''%gex_telegram%main.py%''\"\" get ProcessId)"
+    ]
+  }
+}

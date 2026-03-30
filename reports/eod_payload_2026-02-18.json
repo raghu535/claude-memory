@@ -1,0 +1,96 @@
+{
+  "generated_at_utc": "2026-02-18T21:11:32.143953+00:00",
+  "date_pt": "2026-02-18",
+  "summary": {
+    "rows": 427,
+    "start_time": "06:30:17",
+    "end_time": "12:59:40",
+    "open": 6843.22,
+    "last": 6881.14,
+    "chg": 37.92000000000007,
+    "high": 6908.42,
+    "low": 6843.22,
+    "range": 65.19999999999982,
+    "ng_mean": 7.964184655426229,
+    "ng_min": -10.543683908,
+    "ng_max": 19.913011697,
+    "ng_last": 16.875959527,
+    "ng_slope_per_hr": 0.895374193985245,
+    "ng_sign_flips": 20,
+    "stale_px_ratio": 7.728337236533958,
+    "stale_gamma_ratio": 7.728337236533958,
+    "near_floor_pct": 15.456674473067917,
+    "near_wall_pct": 59.250585480093676,
+    "between_levels_pct": 52.69320843091335,
+    "floor_shift_count": 275,
+    "wall_shift_count": 241,
+    "roundtrip_artifact_count": 181,
+    "dominant_price": 6843.22,
+    "dominant_price_pct": 28.57142857142857,
+    "put_floor_last": 6880.0,
+    "call_wall_last": 6880.0
+  },
+  "regime": "moderate_pos_gamma",
+  "gap_bias": {
+    "label": "mixed_low_edge",
+    "up_prob_pct": 52.02488889455281,
+    "down_prob_pct": 45.205762635585394,
+    "expected_gap": 4.804605856337125,
+    "method": "distance_weighted_nn20",
+    "sample_n": 20
+  },
+  "hot_windows": {
+    "w10": {
+      "window_min": 10,
+      "range": 63.44999999999982,
+      "start_time": "07:59:06",
+      "end_time": "08:08:55"
+    },
+    "w30": {
+      "window_min": 30,
+      "range": 63.44999999999982,
+      "start_time": "07:39:12",
+      "end_time": "08:08:55"
+    }
+  },
+  "late_lotto_context": [
+    {
+      "horizon_min": 5,
+      "pivot_type": "from_low",
+      "touched_ma": "ma_5m_20",
+      "n": 11,
+      "win_pct": 100.0,
+      "avg_net": 5.24636363636364
+    },
+    {
+      "horizon_min": 10,
+      "pivot_type": "from_low",
+      "touched_ma": "ma_5m_20",
+      "n": 11,
+      "win_pct": 100.0,
+      "avg_net": 7.467272727272757
+    }
+  ],
+  "messages": [
+    {
+      "event_type": "GEX_REGIME",
+      "text": "GEX Regime 2026-02-18\nRegime=moderate_pos_gamma | Price 6843.22->6881.14 (+37.92) Range=65.20\nGamma mean/min/max=+7.96/-10.54/+19.91 Bn | slope=+0.90 Bn/hr | flips=20\nLevels last: floor=6880 wall=6880 | near_floor=15.5% near_wall=59.3%\nHot windows: 10m 63.45pts (07:59:06->08:08:55), 30m 63.45pts (07:39:12->08:08:55)\nDataQuality: roundtrip=181 | dominant_px=6843.22(28.6%)",
+      "channel": "@codex_gex"
+    },
+    {
+      "event_type": "GAP_BIAS",
+      "text": "Gap Bias 2026-02-18 -> next open\nlabel=mixed_low_edge | up=52.0% down=45.2% | exp_gap=+4.80 pts\nmethod=distance_weighted_nn20 n=20 | confidence=low",
+      "channel": "@codex_gex"
+    },
+    {
+      "event_type": "EOD_SUMMARY",
+      "text": "Tomorrow Playbook 2026-02-18\nBias=bullish_reclaim_bias\nBull trigger: reclaim/hold >= 6881\nBear trigger: lose/fail reclaim <= 6880\nRisk filter: avoid size-up when DataQuality != clean\nLotto context: 5m:from_low->ma_5m_20 (N=11 W=100.0% Net=+5.25); 10m:from_low->ma_5m_20 (N=11 W=100.0% Net=+7.47)",
+      "channel": "@codex_gex"
+    },
+    {
+      "event_type": "TRADE_ALERT",
+      "text": "Tomorrow Playbook 2026-02-18\nBias=bullish_reclaim_bias\nBull trigger: reclaim/hold >= 6881\nBear trigger: lose/fail reclaim <= 6880\nRisk filter: avoid size-up when DataQuality != clean\nLotto context: 5m:from_low->ma_5m_20 (N=11 W=100.0% Net=+5.25); 10m:from_low->ma_5m_20 (N=11 W=100.0% Net=+7.47)",
+      "channel": "@codexchannels"
+    }
+  ]
+}
